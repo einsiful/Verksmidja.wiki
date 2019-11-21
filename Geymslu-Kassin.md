@@ -5,7 +5,7 @@ Ef ég segi satt þá veit ég ekki sjálfur alveg tilganginn með þennan kassa
 Við notuðum forrit sem heitir InkScape og er til þess að laserprenta út hluti.
 
 3. ## Hér er SVG Mynd
-
+Ég notaði ekki SVG Mynd
 4. ## Hér er tenging á PDF fyrir laser prentarann.
 
 ![](https://github.com/einsiful/Verksmidja/blob/master/download.png)

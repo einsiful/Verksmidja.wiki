@@ -8,7 +8,7 @@ Við notuðum forrit sem heitir InkScape og er til þess að laserprenta út hlu
 
 4. ## Hér er tenging á PDF fyrir laser prentarann.
 
-![](https://github.com/einsiful/Verksmidja/blob/master/Einarlaser.pdf)
+![](https://github.com/einsiful/Verksmidja/blob/master/download.png)
 
 5. ## Ljósmynd líka.
 

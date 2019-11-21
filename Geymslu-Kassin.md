@@ -7,6 +7,7 @@ Við notuðum forrit sem heitir InkScape og er til þess að laserprenta út hlu
 3. ## Hér er SVG Mynd
 
 4. ## Hér er tenging á PDF fyrir laser prentarann.
+
 ![](https://github.com/einsiful/Verksmidja/blob/master/Einarlaser.pdf)
 
 5. ## Ljósmynd líka.

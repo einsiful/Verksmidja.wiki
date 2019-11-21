@@ -8,7 +8,8 @@ Erfileikarnir sem kemur oftast upp eru útreikningurinn aðalega fynnst mér þa
 
 Vandamál sem gæti komið er að þetta gæti verið vitlaust reiknað út á þá getur kassin "Hrunið" af því að "Support-ið" sem er sett á hlutin gæti ekki stutt við það sem maður er að prenta út.
 
-3. ## Hér eru mælingar sem við gerum og mynd.![blasllb](https://github.com/einsiful/Verksmidja/blob/master/20191121_103941(1).jpg)
+3. ## Hér eru mælingar sem við gerum og mynd.
+![](https://github.com/einsiful/Verksmidja/blob/master/20191121_105250(3).jpg)
 4. ## Hvað notuðum við og hvað gerum við og hvernig?
 Við notuðum vefsíðuna sem ég nefndi hérna fyrir ofan sem heitir [Tinkercad](https://www.tinkercad.com/), Við bjuggum til hulstur utan um Arduino
 

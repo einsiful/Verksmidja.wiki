@@ -10,6 +10,7 @@ Vandamál sem gæti komið er að þetta gæti verið vitlaust reiknað út á �
 
 3. ## Hér eru mælingar sem við gerum og mynd.
 ![](https://github.com/einsiful/Verksmidja/blob/master/20191121_105250(3).jpg)
+
 4. ## Hvað notuðum við og hvað gerum við og hvernig?
 Við notuðum vefsíðuna sem ég nefndi hérna fyrir ofan sem heitir [Tinkercad](https://www.tinkercad.com/), Við bjuggum til hulstur utan um Arduino
 
@@ -20,3 +21,4 @@ við Kveiktum bara á tölvuni og hlustuðum bara á kennaran hvenrig maður not
 [3D BOX](https://www.tinkercad.com/things/8pq8vWXBsCn-sizzling-amur)
 
 6. ## Mynd
+![](https://github.com/einsiful/Verksmidja/blob/master/20191121_104546(3).jpg)
